@@ -1,0 +1,17 @@
+2026-11-30 16:08:40 START perform_meta_analysis_sexstrat_genes_tissue_scleroderma
+2026-11-30 16:10:13 END   perform_meta_analysis_sexstrat_genes_tissue_scleroderma exit=0
+2026-11-30 16:10:13 START perform_meta_analysis_sexstrat_pathways_tissue_scleroderma
+2026-11-30 16:18:12 END   perform_meta_analysis_sexstrat_pathways_tissue_scleroderma exit=0
+2026-11-30 16:18:12 START perform_meta_analysis_sexstrat_pathways_tissue_crohn
+2026-11-30 18:07:29 END   perform_meta_analysis_sexstrat_pathways_tissue_crohn exit=0
+2026-11-30 18:07:29 START perform_meta_analysis_sexstrat_genes_tissue_uc
+2026-11-30 18:10:26 END   perform_meta_analysis_sexstrat_genes_tissue_uc exit=0
+2026-11-30 18:10:26 START perform_meta_analysis_sexstrat_pathways_tissue_uc
+2026-11-30 20:27:26 END   perform_meta_analysis_sexstrat_pathways_tissue_uc exit=0
+2026-11-30 20:27:26 START perform_meta_analysis_gsva_sex_healthy_uc_GUT
+2026-11-30 21:29:05 END   perform_meta_analysis_gsva_sex_healthy_uc_GUT exit=0
+2026-11-30 21:29:05 START compare_sex_specific_disease_signature
+2026-11-30 21:30:07 END   compare_sex_specific_disease_signature exit=0
+2026-11-30 21:30:07 START compare_patients_vs_healthy_sex
+2026-11-30 21:30:57 END   compare_patients_vs_healthy_sex exit=0
+ALL_DONE

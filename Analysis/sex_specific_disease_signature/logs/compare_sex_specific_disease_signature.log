@@ -1,0 +1,176 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+BLOOD | genes | crohn: 19950 feature
+BLOOD | genes | diabetes: 16456 feature
+BLOOD | genes | lupus: 20227 feature
+BLOOD | genes | ra: 16648 feature
+BLOOD | genes | uc: 19830 feature
+BLOOD | hallmarks | crohn: 50 feature
+BLOOD | hallmarks | diabetes: 50 feature
+BLOOD | hallmarks | lupus: 50 feature
+BLOOD | hallmarks | ra: 50 feature
+BLOOD | hallmarks | uc: 50 feature
+BLOOD | kegg | crohn: 186 feature
+BLOOD | kegg | diabetes: 186 feature
+BLOOD | kegg | lupus: 186 feature
+BLOOD | kegg | ra: 186 feature
+BLOOD | kegg | uc: 186 feature
+BLOOD | wikipathways | crohn: 661 feature
+BLOOD | wikipathways | diabetes: 660 feature
+BLOOD | wikipathways | lupus: 664 feature
+BLOOD | wikipathways | ra: 660 feature
+BLOOD | wikipathways | uc: 661 feature
+TISSUE | genes | crohn: 21998 feature
+TISSUE | genes | psoriasis: 13997 feature
+TISSUE | genes | scleroderma: 14878 feature
+TISSUE | genes | uc: 23978 feature
+TISSUE | hallmarks | crohn: 50 feature
+TISSUE | hallmarks | psoriasis: 50 feature
+TISSUE | hallmarks | scleroderma: 50 feature
+TISSUE | hallmarks | uc: 50 feature
+TISSUE | kegg | crohn: 186 feature
+TISSUE | kegg | psoriasis: 186 feature
+TISSUE | kegg | scleroderma: 186 feature
+TISSUE | kegg | uc: 186 feature
+TISSUE | wikipathways | crohn: 662 feature
+TISSUE | wikipathways | psoriasis: 647 feature
+TISSUE | wikipathways | scleroderma: 642 feature
+TISSUE | wikipathways | uc: 662 feature
+   context feature_type     disease n_features spearman_ES_M_vs_F n_sig_M
+1    BLOOD        genes       crohn      19950          0.6871599     811
+2    BLOOD        genes    diabetes      16456          0.2488759       0
+3    BLOOD        genes       lupus      20227          0.5761417     852
+4    BLOOD        genes          ra      16648          0.6887482    4553
+5    BLOOD        genes          uc      19830          0.5483115     474
+6    BLOOD    hallmarks       crohn         50          0.8917647      11
+7    BLOOD    hallmarks    diabetes         50          0.5086675       0
+8    BLOOD    hallmarks       lupus         50          0.9223049      32
+9    BLOOD    hallmarks          ra         50          0.7429052      18
+10   BLOOD    hallmarks          uc         50          0.8019688      12
+11   BLOOD         kegg       crohn        186          0.8488407      21
+12   BLOOD         kegg    diabetes        186          0.4664043       1
+13   BLOOD         kegg       lupus        186          0.7669643      24
+14   BLOOD         kegg          ra        186          0.6980955      38
+15   BLOOD         kegg          uc        186          0.7221527      32
+16   BLOOD wikipathways       crohn        661          0.8500343      83
+17   BLOOD wikipathways    diabetes        660          0.3756572       0
+18   BLOOD wikipathways       lupus        664          0.7947385     148
+19   BLOOD wikipathways          ra        660          0.7249784     193
+20   BLOOD wikipathways          uc        661          0.6762119      75
+21  TISSUE        genes       crohn      21998          0.7744736    2336
+22  TISSUE        genes   psoriasis      13997          0.8145098    1439
+23  TISSUE        genes scleroderma      14878          0.5534662     144
+24  TISSUE        genes          uc      23978          0.6445844    1542
+25  TISSUE    hallmarks       crohn         50          0.9777191      29
+26  TISSUE    hallmarks   psoriasis         50          0.8974310      21
+27  TISSUE    hallmarks scleroderma         50          0.8333733       7
+28  TISSUE    hallmarks          uc         50          0.8954142      11
+29  TISSUE         kegg       crohn        186          0.9405191      32
+30  TISSUE         kegg   psoriasis        186          0.8623594      36
+31  TISSUE         kegg scleroderma        186          0.5877271       3
+32  TISSUE         kegg          uc        186          0.8460247      23
+33  TISSUE wikipathways       crohn        662          0.9503737     211
+34  TISSUE wikipathways   psoriasis        647          0.8898953     186
+35  TISSUE wikipathways scleroderma        642          0.6585903       0
+36  TISSUE wikipathways          uc        662          0.8435054     125
+   n_sig_F n_shared n_opposite n_male_specific n_female_specific
+1     1549      390          0               0                 1
+2        0        0          0               0                 0
+3     1835      538          0               0                 0
+4      926      529          0            1232                 2
+5       81       19          0               0                 0
+6        6        3          0               0                 0
+7        1        0          0               0                 0
+8       30       24          0               0                 0
+9        4        4          0               1                 0
+10       0        0          0               0                 0
+11       8        5          0               0                 0
+12       0        0          0               0                 0
+13      47       13          0               0                 0
+14      17        7          0               1                 0
+15       5        2          0               0                 0
+16      76       37          0               0                 0
+17       0        0          0               0                 0
+18     197       98          0               0                 0
+19      60       32          0              13                 0
+20      14        8          0               0                 0
+21    1119      809          0               0                 0
+22     758      427          0               0                 0
+23    1569      103          0               0                 0
+24     672      334          0               0                 0
+25      17       17          0               0                 0
+26      21       16          0               0                 0
+27      21        4          0               0                 0
+28       7        6          0               0                 0
+29      24       15          0               0                 0
+30      43       21          0               0                 0
+31      43        2          0               0                 0
+32      24       13          0               0                 0
+33      99       96          0               0                 0
+34     201      125          0               0                 0
+35     211        0          0               0                 0
+36      78       59          0               0                 0
+   n_interaction_fdr05 n_one_sex_only_no_interaction
+1                    1                          1579
+2                    0                             0
+3                    0                          1611
+4                 1450                          3187
+5                    0                           517
+6                    0                            11
+7                    0                             1
+8                    0                            14
+9                    2                            13
+10                   0                            12
+11                   0                            19
+12                   0                             1
+13                   0                            45
+14                   1                            40
+15                   0                            33
+16                   0                            85
+17                   0                             0
+18                   0                           149
+19                  17                           176
+20                   0                            73
+21                   0                          1837
+22                   0                          1343
+23                   0                          1507
+24                   0                          1546
+25                   0                            12
+26                   0                            10
+27                   0                            20
+28                   0                             6
+29                   0                            26
+30                   0                            37
+31                   0                            42
+32                   0                            21
+33                   0                           118
+34                   0                           137
+35                   0                           211
+36                   0                            85
+                    context feature_type n_diseases n_pooled n_robust
+BLOOD genes           BLOOD        genes          5    19001        0
+BLOOD hallmarks       BLOOD    hallmarks          5       50        0
+BLOOD kegg            BLOOD         kegg          5      186        0
+BLOOD wikipathways    BLOOD wikipathways          5      663        0
+TISSUE genes         TISSUE        genes          4    15659        0
+TISSUE hallmarks     TISSUE    hallmarks          4       50        0
+TISSUE kegg          TISSUE         kegg          4      186        0
+TISSUE wikipathways  TISSUE wikipathways          4      650        0
+                    n_robust_non_sex_linked n_stronger_in_males
+BLOOD genes                               0                   0
+BLOOD hallmarks                           0                   0
+BLOOD kegg                                0                   0
+BLOOD wikipathways                        0                   0
+TISSUE genes                              0                   0
+TISSUE hallmarks                          0                   0
+TISSUE kegg                               0                   0
+TISSUE wikipathways                       0                   0
+                    n_stronger_in_females
+BLOOD genes                             0
+BLOOD hallmarks                         0
+BLOOD kegg                              0
+BLOOD wikipathways                      0
+TISSUE genes                            0
+TISSUE hallmarks                        0
+TISSUE kegg                             0
+TISSUE wikipathways                     0
+[1] "###############DONE! (sex-specific disease signature)"

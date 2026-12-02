@@ -48,7 +48,6 @@ Campioni per GSE, gruppo e sesso (servono >= 2 casi e >= 2 sani per sesso in ogn
 
            
             case control
-  GSE105074    2      10
   GSE107499   41       0
   GSE111889   28      15
   GSE126124    2      10
@@ -69,7 +68,6 @@ Campioni per GSE, gruppo e sesso (servono >= 2 casi e >= 2 sani per sesso in ogn
 
            
             case control
-  GSE105074    1       5
   GSE107499   46       0
   GSE111889   17      12
   GSE126124    2      11
@@ -86,7 +84,7 @@ Campioni per GSE, gruppo e sesso (servono >= 2 casi e >= 2 sani per sesso in ogn
   GSE48634    34      28
   GSE83687    15      11
 
-######## FIRMA DI MALATTIA - SOLO MASCHI (371 casi, 185 sani)
+######## FIRMA DI MALATTIA - SOLO MASCHI (370 casi, 180 sani)
 Setting options('download.file.method.GEOquery'='auto')
 Setting options('GEOquery.inmemory.gpl'=FALSE)
 Found 1 file(s)
@@ -150,12 +148,7 @@ Computing Fisher's output...[1] "character"
 [1] "character"
 [1] "character"
 [1] "character"
-######## FIRMA DI MALATTIA - SOLO FEMMINE (347 casi, 176 sani)
-Found 1 file(s)
-GSE105074_series_matrix.txt.gz
-Using locally cached version: ../../../../../geo_data//GSE105074_series_matrix.txt.gz
-Using locally cached version of GPL10558 found here:
-../../../../../geo_data//GPL10558.soft.gz 
+######## FIRMA DI MALATTIA - SOLO FEMMINE (345 casi, 166 sani)
 Found 1 file(s)
 GSE126124_series_matrix.txt.gz
 Using locally cached version: ../../../../../geo_data//GSE126124_series_matrix.txt.gz
@@ -182,31 +175,43 @@ Using locally cached version: ../../../../../geo_data//GSE48634_series_matrix.tx
 Using locally cached version of GPL10558 found here:
 ../../../../../geo_data//GPL10558.soft.gz 
           Length Class  Mode
-GSE105074 1      -none- list
 GSE126124 1      -none- list
 GSE178753 1      -none- list
 GSE38713  1      -none- list
 GSE42911  1      -none- list
 GSE48634  1      -none- list
-[1] "GSE105074_series_matrix.txt.gz"
 [1] "GSE126124_series_matrix.txt.gz"
 [1] "GSE178753_series_matrix.txt.gz"
 [1] "GSE38713_series_matrix.txt.gz"
 [1] "GSE42911_series_matrix.txt.gz"
 [1] "GSE48634_series_matrix.txt.gz"
- [1] "GSE105074" "GSE126124" "GSE178753" "GSE38713"  "GSE42911"  "GSE48634" 
- [7] "GSE107593" "GSE109142" "GSE111889" "GSE112057" "GSE117993" "GSE128682"
-[13] "GSE130038" "GSE137344" "GSE138364" "GSE150961" "GSE152320" "GSE159008"
-[19] "GSE179128" "GSE186507" "GSE193677" "GSE72819"  "GSE83687"  "GSE95435" 
-[25] "GSE95446"  "GSE95450" 
- [1] "GSE105074" "GSE126124" "GSE178753" "GSE38713"  "GSE42911"  "GSE48634" 
- [7] "GSE111889" "GSE137344" "GSE159008" "GSE193677" "GSE83687" 
-Found common probes in 5 
-Found common probes in 6 
+ [1] "GSE126124" "GSE178753" "GSE38713"  "GSE42911"  "GSE48634"  "GSE107593"
+ [7] "GSE109142" "GSE111889" "GSE112057" "GSE117993" "GSE128682" "GSE130038"
+[13] "GSE137344" "GSE138364" "GSE150961" "GSE152320" "GSE159008" "GSE179128"
+[19] "GSE186507" "GSE193677" "GSE72819"  "GSE83687"  "GSE95435"  "GSE95446" 
+[25] "GSE95450" 
+ [1] "GSE126124" "GSE178753" "GSE38713"  "GSE42911"  "GSE48634"  "GSE111889"
+ [7] "GSE137344" "GSE159008" "GSE193677" "GSE83687" 
+Found common probes in 4 
+Found common probes in 7 
 Found common probes in 8 
 Found common probes in 9 
 Found common probes in 10 
-Found common probes in 11 
-Computing effect sizes...Error in rep(1:nrow(df), sapply(skey, length)) : invalid 'times' argument
-Calls: source ... .combine.effect.sizes -> lapply -> FUN -> .expand.df -> [ -> [.data.frame
-Execution halted
+Computing effect sizes...
+Computing summary effect sizes...
+Computing Fisher's output...[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "character"
+[1] "###############DONE! (sex-stratified disease signature, genes)"
