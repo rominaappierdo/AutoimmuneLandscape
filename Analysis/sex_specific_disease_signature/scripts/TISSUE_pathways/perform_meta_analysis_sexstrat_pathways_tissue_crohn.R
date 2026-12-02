@@ -60,6 +60,7 @@ series<-series[!series %in% c("GSE1710", "GSE83982") ]
 #Add to "series" the RNAseq series
 series<-append(series, readLines(rnaseq_series))
 data<-data[data$GSE %in% series,]
+data <- data[data$GSE != "GSE77387", ]  # piattaforma con pochi geni: gene set vuoti in ssGSEA
 
 
 comp<-list(c("crohn's disease", "crohn's disease (active)", "crohn's disease (colon-only)", "crohn's disease (colonic)",

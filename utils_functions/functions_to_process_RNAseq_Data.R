@@ -379,6 +379,7 @@ fpkm<-function(data, gse, plt= 'NULL'){
                                  
 create_metaobject_from_rnaseq<- function(path_series, downloaded_RNAseq_directory){
     series<-readLines(path_series)
+    if (length(series) == 0) return(list(originalData = list()))  # malattia senza serie RNA-seq
     list_series<-c()
     for (i in series){
         path<-paste0(downloaded_RNAseq_directory,i,"/", i, ".rds",sep="")

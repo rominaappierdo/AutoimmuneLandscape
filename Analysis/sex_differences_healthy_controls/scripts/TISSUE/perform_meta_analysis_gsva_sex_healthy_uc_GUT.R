@@ -52,6 +52,7 @@ series<-unique(series[!grepl("GPL", series)])
 #Add to "series" the RNAseq series
 series<-append(series, readLines(rnaseq_series))
 data<-data[data$GSE %in% series,]
+data <- data[data$GSE != "GSE105074", ]  # 2 campioni UC con espressione tutta NA: rompe il mapping sonde-geni
 
 
 comp<-list(c("ulcerative colitis", "ulcerative colitis (active)", "ulcerative colitis (extensive)", "ulcerative colitis (inactive)",

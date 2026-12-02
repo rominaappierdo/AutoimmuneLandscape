@@ -20,4 +20,10 @@ BLOOD	wikipathways	lupus	gsva_lupus_male_vs_female_whole blood	664	0	0	0	0	NA
 BLOOD	wikipathways	multiple_sclerosis	gsva_ms_male_vs_female__whole blood	663	9	6	3	9	/mnt/data3/appierdo/AutoimmuneLandscape/Analysis/sex_differences_top_plots/output_pathways/BLOOD/wikipathways/multiple_sclerosis/gsva_ms_male_vs_female__whole blood_top_features_FDR0.05_ES0.4.pdf
 BLOOD	wikipathways	ra	gsva_ra_male_vs_female__whole blood	663	11	7	4	11	/mnt/data3/appierdo/AutoimmuneLandscape/Analysis/sex_differences_top_plots/output_pathways/BLOOD/wikipathways/ra/gsva_ra_male_vs_female__whole blood_top_features_FDR0.05_ES0.4.pdf
 BLOOD	wikipathways	uc	gsva_uc_male_vs_female__whole blood	664	33	16	17	33	/mnt/data3/appierdo/AutoimmuneLandscape/Analysis/sex_differences_top_plots/output_pathways/BLOOD/wikipathways/uc/gsva_uc_male_vs_female__whole blood_top_features_FDR0.05_ES0.4.pdf
+TISSUE	hallmarks	crohn	GUT_gsva_crohn_male_vs_female_tissue	50	0	0	0	0	NA
+TISSUE	hallmarks	uc	GUT_gsva_uc_male_vs_female_tissue	50	0	0	0	0	NA
+TISSUE	kegg	crohn	GUT_gsva_crohn_male_vs_female_tissue	186	0	0	0	0	NA
+TISSUE	kegg	uc	GUT_gsva_uc_male_vs_female_tissue	186	0	0	0	0	NA
+TISSUE	wikipathways	crohn	GUT_gsva_crohn_male_vs_female_tissue	663	1	1	0	1	/mnt/data3/appierdo/AutoimmuneLandscape/Analysis/sex_differences_top_plots/output_pathways/TISSUE/wikipathways/crohn/GUT_gsva_crohn_male_vs_female_tissue_top_features_FDR0.05_ES0.4.pdf
 TISSUE	wikipathways	scleroderma	SKIN_gsva_scleroderma_male_vs_female_tissue	664	51	19	32	51	/mnt/data3/appierdo/AutoimmuneLandscape/Analysis/sex_differences_top_plots/output_pathways/TISSUE/wikipathways/scleroderma/SKIN_gsva_scleroderma_male_vs_female_tissue_top_features_FDR0.05_ES0.4.pdf
+TISSUE	wikipathways	uc	GUT_gsva_uc_male_vs_female_tissue	663	0	0	0	0	NA
