@@ -3,3 +3,7 @@ BLOOD	genes	5	19001	0	0	0	0
 BLOOD	hallmarks	5	50	0	0	0	0
 BLOOD	kegg	5	186	0	0	0	0
 BLOOD	wikipathways	5	663	0	0	0	0
+TISSUE	genes	4	15659	0	0	0	0
+TISSUE	hallmarks	4	50	0	0	0	0
+TISSUE	kegg	4	186	0	0	0	0
+TISSUE	wikipathways	4	650	0	0	0	0
